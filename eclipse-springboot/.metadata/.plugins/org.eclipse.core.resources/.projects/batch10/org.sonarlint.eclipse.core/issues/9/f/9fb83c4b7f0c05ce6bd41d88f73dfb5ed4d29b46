@@ -1,0 +1,9 @@
+
+ç
+java:S2293"YReplace the type specification in this constructor call with the diamond operator ("<>").b 8b0a6ac050d4885a841a9d76cd0bf23fh
+v
+java:S6813"BRemove this field injection and use constructor injection instead.b 0132ec8cee01c5dd244e1a60fe6448a1h
+î
+java:S1488"`Immediately return this expression instead of assigning it to the temporary variable "response".b 8964a893ce7268aac404b589330eac9fh
+~
+java:S4488"JReplace "@RequestMapping(method = RequestMethod.POST)" with "@PostMapping"b da96c53f00f8b26f1cc29c20b05f4ee1h

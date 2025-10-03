@@ -1,0 +1,4 @@
+
+ç	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 6a1b2d1e004a7d920314b21057055901h
+$
+java:S4032"Remove this package.h

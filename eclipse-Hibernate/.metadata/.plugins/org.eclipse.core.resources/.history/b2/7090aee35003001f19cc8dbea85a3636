@@ -1,0 +1,11 @@
+package jdbc;
+
+import java.sql.*;
+public class DYOP {
+	public  void saveemployee(String name,int age,long salary,String dept) {
+		
+		
+	}
+	
+
+}

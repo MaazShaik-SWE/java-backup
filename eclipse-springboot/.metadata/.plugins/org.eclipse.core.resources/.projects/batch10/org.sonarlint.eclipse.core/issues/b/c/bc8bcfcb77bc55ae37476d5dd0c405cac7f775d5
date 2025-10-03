@@ -1,0 +1,6 @@
+
+é
+java:S1488"ZImmediately return this expression instead of assigning it to the temporary variable "st".b 267e25feae81a47c723d6c3a2bcf8b31h
+ç	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b e40b05574e279831da9758079c2db217h
+v
+java:S6813"BRemove this field injection and use constructor injection instead.b 0132ec8cee01c5dd244e1a60fe6448a1h

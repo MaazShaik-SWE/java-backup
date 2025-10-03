@@ -1,0 +1,8 @@
+package com.tejait.batch10.repository;
+
+import org.springframework.stereotype.Repository;
+
+@Repository
+public class StudentoneRepository {
+
+}

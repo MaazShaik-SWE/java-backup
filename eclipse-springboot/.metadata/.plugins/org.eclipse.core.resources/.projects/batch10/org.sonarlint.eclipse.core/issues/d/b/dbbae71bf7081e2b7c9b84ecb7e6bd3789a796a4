@@ -1,0 +1,24 @@
+
+}
+java:S6813{"BRemove this field injection and use constructor injection instead.8èüÑş1b 0132ec8cee01c5dd244e1a60fe6448a1h
+z
+java:S1128"?Remove this unused import 'com.tejait.batch10.model.Employee1'.8íæ­µş1b 391012d4bc5bbc5a1fa8bcd606c93377h
+e	java:S106c"+Replace this use of System.out by a logger.8Ï‹¤øı1b bb1c3f2ea781263d3a2bb92b06a2061fh
+ƒ
+java:S1128$"HRemove this unused import 'com.tejait.batch10.service.EmployeeService1'.8íæ­µş1b de1909f6fb2e84f9f8abeeecada4c17bh
+v	java:S125D"<This block of commented-out lines of code should be removed.8­öÀ‰ü1b cbb184dd8e05c9709e5dcaedaa0495cfh
+r
+java:S1128"7Remove this unused import 'java.text.SimpleDateFormat'.8…ºßÕş1b cc413db771d17601860b4d8843c50de9h
+
+java:S1128"RRemove this unused import 'org.springframework.web.bind.annotation.RequestMethod'.8íæ­µş1b 588799d9696a284cafa04e38623e3a10h
+}
+java:S6813+"BRemove this field injection and use constructor injection instead.8’ÜÌù1b 0132ec8cee01c5dd244e1a60fe6448a1h
+”
+java:S2293]"YReplace the type specification in this constructor call with the diamond operator ("<>").8šÃ˜Îş1b 339726e7b79d09cc2337920bcb275709h
+q
+java:S1128"6Remove this unused import 'java.io.InputStreamReader'.8…ºßÕş1b 8aaf60f614be9ac5e8804829ea28ffa5h
+n
+java:S1128"3Remove this unused import 'java.io.BufferedReader'.8…ºßÕş1b 0e794e4a956dc7a46732da2a38d615a0h
+v	java:S125B"<This block of commented-out lines of code should be removed.8­öÀ‰ü1b 6764037af160f2b258e12ab6f4570089h
+”
+java:S22939"YReplace the type specification in this constructor call with the diamond operator ("<>").8’ÜÌù1b 3bf9dda82ede11a9b067f151e796dda3h

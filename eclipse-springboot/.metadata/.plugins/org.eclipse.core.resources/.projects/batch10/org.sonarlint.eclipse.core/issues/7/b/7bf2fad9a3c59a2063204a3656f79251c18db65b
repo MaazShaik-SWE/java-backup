@@ -1,0 +1,44 @@
+
+—
+java:S1488Q"\Immediately return this expression instead of assigning it to the temporary variable "list".8¬„Ç‚õ1b c017a73f8def1300b82639f2f8f9c8a3h
+v	java:S125I"<This block of commented-out lines of code should be removed.8¯óÂ‚õ1b 6e92b8d07676c8d8d8d0fe8a2e90b936h
+n
+java:S1128"3Remove this unused import 'java.io.BufferedReader'.8èË“Üü1b 0e794e4a956dc7a46732da2a38d615a0h
+~
+java:S6813ö"BRemove this field injection and use constructor injection instead.8èË“Üü1b 0132ec8cee01c5dd244e1a60fe6448a1h
+u
+java:S1128":Remove this unused import 'java.io.ByteArrayOutputStream'.8èË“Üü1b e67cc8822d52e6728cfa6f098ca962c3h
+v
+java:S6813%"BRemove this field injection and use constructor injection instead.b 0132ec8cee01c5dd244e1a60fe6448a1h
+—
+java:S1488J"\Immediately return this expression instead of assigning it to the temporary variable "list".8¯óÂ‚õ1b d2c72f85a9c07d4bc56c4d86a5cfd5dbh
+—
+java:S1488C"\Immediately return this expression instead of assigning it to the temporary variable "list".8Šš‹ƒõ1b 6ac2cecdc130d980a76407b2dca5a7d8h
+v	java:S125P"<This block of commented-out lines of code should be removed.8¬„Ç‚õ1b f3da7936a54e3bbbef10e212575f99ffh
+h
+java:S1068$"-Remove this unused "FILE_PATH" private field.8´›¤¦÷1b c66b718fccde8692bf1f26cb604b326bh
+v	java:S125A"<This block of commented-out lines of code should be removed.8Šš‹ƒõ1b 990482f97b532bf6b58fb40be9660a83h
+
+java:S1488/"[Immediately return this expression instead of assigning it to the temporary variable "emp".b f6ab6686c660c0305fc9e52330f36b8fh
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b e40b05574e279831da9758079c2db217h
+y
+java:S1128">Remove this unused import 'com.tejait.batch10.model.Employee'.8èË“Üü1b a2f0734c76a76ded12410c3c712462b3h
+w	java:S125”"<This block of commented-out lines of code should be removed.8‹Š…ô1b dea53a13c679ae12f17e7a64613ee8e6h
+—
+java:S1488W"\Immediately return this expression instead of assigning it to the temporary variable "list".8ê¥Üó1b 1d95c2328f7f58d256cf5a0e9d01a9e5h
+k
+java:S1128"0Remove this unused import 'java.io.IOException'.8èË“Üü1b b4d0c6ab436c3bc3a3bfe8df6b26cb6eh
+d
+java:S1128")Remove this unused import 'java.io.File'.8èË“Üü1b e8db65113c8c1ea42554352892db1143h
+k
+java:S1128"0Remove this unused import 'java.util.ArrayList'.8èË“Üü1b 510ef3bd202c030c041eba1094753b66h
+w	java:S125’"<This block of commented-out lines of code should be removed.8‹Š…ô1b 24d2adb6a46be6efa7560c3dcedf04b1h
+o
+java:S1128"4Remove this unused import 'java.awt.print.Pageable'.8èË“Üü1b 4ae8330c4fb3555e333e999ffe2bfd90h
+t
+java:S1854Ï"8Remove this useless assignment to local variable "list".8´ûá€õ1b 93ae47def798d0a1b4802537c7b7fe3fh
+j
+java:S1128"/Remove this unused import 'java.io.FileReader'.8èË“Üü1b a9fb233e005b3e6875ad0c057a9b5623h
+‡	java:S128Î"LEnd this switch case with an unconditional break, return or throw statement.8´ûá€õ1b e62ccc1a8da5d35cdeaa543930ec1a53h
+
+java:S1488;"[Immediately return this expression instead of assigning it to the temporary variable "emp".b 1bfa9c601b6fd77a491041f9197558d9h

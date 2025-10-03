@@ -1,0 +1,5 @@
+
+o	java:S125"<This block of commented-out lines of code should be removed.b 0ee572928761d612575ef524fa86968bh
+n
+java:S1118":Add a private constructor to hide the implicit public one.b f1875a9343edcf41c6745985c92ce2ach
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 3f57e21fa93ad5616438f0e84ed1da16h

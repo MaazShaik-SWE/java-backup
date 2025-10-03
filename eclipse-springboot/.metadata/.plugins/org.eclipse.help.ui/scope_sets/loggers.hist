@@ -1,0 +1,6 @@
+#Mon Sep 16 18:16:45 MDT 2024
+__DEFAULT__=false
+expression=loggers
+org.eclipse.help.ui.localSearch.master=true
+org.eclipse.sdk.Eclipse.master=true
+org.eclipse.sdk.Google.master=true

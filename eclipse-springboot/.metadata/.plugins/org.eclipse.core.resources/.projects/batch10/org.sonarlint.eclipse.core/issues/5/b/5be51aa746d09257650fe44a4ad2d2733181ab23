@@ -1,0 +1,4 @@
+
+ç	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 592ad127caaccbd76d88f5f67ca1c71dh
+}
+java:S6813"BRemove this field injection and use constructor injection instead.8ë•°ä¸1b 0132ec8cee01c5dd244e1a60fe6448a1h

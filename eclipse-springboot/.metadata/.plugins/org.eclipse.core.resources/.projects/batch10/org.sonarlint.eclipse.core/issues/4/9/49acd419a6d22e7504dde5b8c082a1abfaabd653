@@ -1,0 +1,6 @@
+
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 3f57e21fa93ad5616438f0e84ed1da16h
+n
+java:S1128"3Remove this unused import 'java.io.BufferedWriter'.8À‡äú1b fd7888f44cfead31c2ddf9296ebd9040h
+j
+java:S1128"/Remove this unused import 'java.io.FileWriter'.8À‡äú1b 47074dcb9b1d57dd37b36467773ff25fh

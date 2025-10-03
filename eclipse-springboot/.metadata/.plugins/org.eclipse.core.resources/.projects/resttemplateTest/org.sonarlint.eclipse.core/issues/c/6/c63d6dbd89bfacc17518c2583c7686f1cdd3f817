@@ -1,0 +1,13 @@
+
+—
+java:S1488"\Immediately return this expression instead of assigning it to the temporary variable "list".8ÄÕÁêù1b f30a875cc488b6a2dc05ee19f68976eah
+—
+java:S1488!"\Immediately return this expression instead of assigning it to the temporary variable "list".8ÄÕÁêù1b 139d692ec36d37612a53b1bb2932777bh
+}
+java:S6813"BRemove this field injection and use constructor injection instead.8ÄÕÁêù1b 0132ec8cee01c5dd244e1a60fe6448a1h
+}
+java:S6813"BRemove this field injection and use constructor injection instead.8ÄÕÁêù1b 0132ec8cee01c5dd244e1a60fe6448a1h
+ƒ
+java:S4488"HReplace "@RequestMapping(method = RequestMethod.GET)" with "@GetMapping"8ÄÕÁêù1b da96c53f00f8b26f1cc29c20b05f4ee1h
+ƒ
+java:S4488"HReplace "@RequestMapping(method = RequestMethod.GET)" with "@GetMapping"8ÄÕÁêù1b da96c53f00f8b26f1cc29c20b05f4ee1h

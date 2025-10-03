@@ -1,0 +1,12 @@
+
+‰
+java:S1128"URemove this unused import 'org.springframework.boot.actuate.health.StatusAggregator'.b 2d267b5b7f17eeb16e46b165a4240618h
+…
+java:S1128
+"QRemove this unused import 'io.github.resilience4j.circuitbreaker.CircuitBreaker'.b 6d22305f5bcf01b87fb244939d9905c5h
+ˆ
+java:S1128"TRemove this unused import 'org.springframework.boot.actuate.health.HealthIndicator'.b 45477f767ccb599b6b8e4edb9c3d24bah
+
+java:S1128"KRemove this unused import 'org.springframework.boot.actuate.health.Health'.b 8225d472cd8f576b1561f215cf2a9235h
+“
+java:S1128"_Remove this unused import 'org.springframework.boot.actuate.health.CompositeHealthContributor'.b 97be48d9026d8f5692574a8bf72d0029h

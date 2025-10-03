@@ -1,0 +1,11 @@
+
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 3f57e21fa93ad5616438f0e84ed1da16h
+…
+java:S2095"JUse try-with-resources or close this "XWPFDocument" in a "finally" clause.8ף®הת1b 3d59347e74321f214e21e2456d3a9a12h
+p
+java:S1128"5Remove this unused import 'java.io.FileOutputStream'.8ף®הת1b 9a4be68a8620f037da31cf13e4df19f4h
+ƒ
+java:S1128
+"HRemove this unused import 'org.apache.poi.xwpf.usermodel.XWPFParagraph'.8ף®הת1b c0a77d4b8703db7fb9fa23d61288fcb5h
+}
+java:S1128"BRemove this unused import 'org.apache.poi.xwpf.usermodel.XWPFRun'.8ף®הת1b 19ac47356b6db99ca93471bad1242335h

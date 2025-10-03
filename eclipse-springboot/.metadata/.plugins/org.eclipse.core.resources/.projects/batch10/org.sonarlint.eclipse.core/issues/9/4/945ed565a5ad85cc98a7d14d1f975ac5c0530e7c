@@ -1,0 +1,18 @@
+
+v
+java:S1068";Remove this unused "jwtAuthenticationFilter" private field.8âä™×þ1b 40fdb5b30d1923bee744abc89643bf44h
+–
+java:S1128"[Remove this unused import 'org.springframework.security.config.http.SessionCreationPolicy'.8âä™×þ1b 3fa4690c0a4aab551c465b970a2f7715h
+v	java:S1256"<This block of commented-out lines of code should be removed.8âä™×þ1b 424acaf441480cd974dac08025512912h
+t
+java:S1068"9Remove this unused "userDetailsServiceImp" private field.8âä™×þ1b c4fa0f261725c6fa6c001e024892b603h
+—
+java:S1128"\Remove this unused import 'org.springframework.security.core.context.SecurityContextHolder'.8âä™×þ1b 8b5e27f3b290ffdaa8f87f726d8c64abh
+¬
+java:S1128"qRemove this unused import 'org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter'.8âä™×þ1b 39ba09df31492e1ceb9704f46f0ee9e2h
+œ
+java:S1128"aRemove this unused import 'org.springframework.security.web.authentication.HttpStatusEntryPoint'.8âä™×þ1b 3dcf2356d9ba0a54e1f18eb2f7ca3db3h
+l
+java:S1068"1Remove this unused "logoutHandler" private field.8âä™×þ1b 42aa1fe81809ecf9a6a018a1b77ed9c2h
+{
+java:S1128"@Remove this unused import 'org.springframework.http.HttpStatus'.8âä™×þ1b 112fa9b8212b84b40482a74f5181f850h

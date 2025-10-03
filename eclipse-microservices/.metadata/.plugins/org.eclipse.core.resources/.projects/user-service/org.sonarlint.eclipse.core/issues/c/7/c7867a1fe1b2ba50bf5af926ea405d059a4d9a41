@@ -1,0 +1,7 @@
+
+v
+java:S6813"BRemove this field injection and use constructor injection instead.b 0132ec8cee01c5dd244e1a60fe6448a1h
+Z
+java:S1452"&Remove usage of generic wildcard type.b d1457b72c3fb323a2671125aef3eab5dh
+\
+java:S5411"(Use a primitive boolean expression here.b 5763d579241aad74e755db5fa1a781a3h

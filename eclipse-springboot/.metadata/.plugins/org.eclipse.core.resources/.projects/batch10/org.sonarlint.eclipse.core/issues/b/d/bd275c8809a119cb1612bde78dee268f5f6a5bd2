@@ -1,0 +1,69 @@
+
+d
+java:S5411Î"(Use a primitive boolean expression here.8ì„±Æø1b b4a88417b3d0170d754c647c30b7216ah
+v	java:S1256"<This block of commented-out lines of code should be removed.8¬ßñ´ó1b 2a1114f4272d753fe23a36e3d68cd293h
+…
+java:S44880"JReplace "@RequestMapping(method = RequestMethod.POST)" with "@PostMapping"8¬ßñ´ó1b da96c53f00f8b26f1cc29c20b05f4ee1h
+}
+java:S6813)"BRemove this field injection and use constructor injection instead.8¬ßñ´ó1b 0132ec8cee01c5dd244e1a60fe6448a1h
+”
+java:S2293_"YReplace the type specification in this constructor call with the diamond operator ("<>").8¬ßñ´ó1b b762b9b16b2928ba4fe13e5a8d8d4d08h
+b
+java:S1125M"'Remove the unnecessary boolean literal.8ïÁáãû1b 68934a3e9455fa72420237eb05902327h
+
+java:S1128"DRemove this unused import 'org.springframework.http.HttpStatusCode'.8ÏÂè…ý1b b12ed1ece419b7f2e6287376cafb8002h
+}
+java:S1128"BRemove this unused import 'com.tejait.batch10.Batch10Application'.8ÏÂè…ý1b d72812328df60a41381eb67834fe9c5ch
+”
+java:S22934"YReplace the type specification in this constructor call with the diamond operator ("<>").8¬ßñ´ó1b fe496154dbe6519f1171368e611a7d9bh
+Œ
+java:S1128"QRemove this unused import 'com.tejait.batch10.exceptions.InsufficientBalanceExc'.8ÏÂè…ý1b b0d76a6f64bcb67269e399e3bc96c686h
+‡
+java:S1128"LRemove this unused import 'com.tejait.batch10.exceptions.UserIdNotFoundexc'.8ÏÂè…ý1b 478b0bb8941ca4553c8a4afc6667483ch
+‹
+java:S1128"PRemove this unused import 'org.springframework.web.bind.annotation.PostMapping'.8ÏÂè…ý1b c7bbfc2c7f23b693736f1db55fa2d284h
+ƒ
+java:S44889"HReplace "@RequestMapping(method = RequestMethod.PUT)" with "@PutMapping"8¬ßñ´ó1b da96c53f00f8b26f1cc29c20b05f4ee1h
+‰
+java:S4488@"NReplace "@RequestMapping(method = RequestMethod.DELETE)" with "@DeleteMapping"8¬ßñ´ó1b da96c53f00f8b26f1cc29c20b05f4ee1h
+f
+java:S1481P"+Remove this unused "empobj" local variable.8ïÁáãû1b 08fb89eb4bbe0a0ea75bb07d80aee4b9h
+†
+java:S1128"KRemove this unused import 'com.tejait.batch10.factoryDesign.FactoryDesign'.8ÏÂè…ý1b f6990b115686377d2a88c1f011a2933eh
+z
+java:S1128"?Remove this unused import 'org.springframework.http.MediaType'.8ÏÂè…ý1b 2d8bf506f6028897152539c38e1c947fh
+”
+java:S2293Z"YReplace the type specification in this constructor call with the diamond operator ("<>").8¬ßñ´ó1b fe496154dbe6519f1171368e611a7d9bh
+k
+java:S3740Þ"/Provide the parametrized type for this generic.8­Ð…Üü1b 7a862810067fb9ac06af4cd24dc7654ch
+|
+java:S3457J"AFormat specifiers should be used instead of string concatenation.8ïÁáãû1b 60675f1de01da7c4e0eb6b5138ea4db2h
+w	java:S125Ï"<This block of commented-out lines of code should be removed.8¥ðÊÇø1b 527e333aca3bf14eec5359bab96153b1h
+k
+java:S3740ß"/Provide the parametrized type for this generic.8­Ð…Üü1b 7a862810067fb9ac06af4cd24dc7654ch
+u
+java:S1854S":Remove this useless assignment to local variable "empobj".8ïÁáãû1b d396bb5e02a92a6de1084609815badc3h
+Œ
+java:S1128"QRemove this unused import 'com.tejait.batch10.exceptions.DetailsAlreadyExistexc'.8ÏÂè…ý1b c94a7ea6c5e3d2c3bcbacd492e1e7affh
+”
+java:S2293D"YReplace the type specification in this constructor call with the diamond operator ("<>").8¬ßñ´ó1b a4f5c9920c2235bcf03341de5d2e2d58h
+w	java:S125›"<This block of commented-out lines of code should be removed.8¬é…ô1b a5f566364916bb0680306dd6f09eccc5h
+
+java:S3655Z"FCall "emp.isPresent()" or "!emp.isEmpty()" before accessing the value.8¬ßñ´ó1b ac8be4aee61f5f6e21b8c5afffb52939h
+v	java:S125<"<This block of commented-out lines of code should be removed.8¬ßñ´ó1b f2fd229cd7ed0fc7bcaedcf26508d182h
+œ
+java:S1488ß"`Immediately return this expression instead of assigning it to the temporary variable "response".8Æ€ïÛü1b 8dae3ce85e751bd3ea178fe96c1d5fe1h
+y
+java:S1128 ">Remove this unused import 'com.tejait.batch10.model.Employee'.8ÏÂè…ý1b a2f0734c76a76ded12410c3c712462b3h
+ƒ
+java:S4488\"HReplace "@RequestMapping(method = RequestMethod.GET)" with "@GetMapping"8¬ßñ´ó1b da96c53f00f8b26f1cc29c20b05f4ee1h
+”
+java:S2293="YReplace the type specification in this constructor call with the diamond operator ("<>").8¬ßñ´ó1b fe496154dbe6519f1171368e611a7d9bh
+ƒ
+java:S4488G"HReplace "@RequestMapping(method = RequestMethod.GET)" with "@GetMapping"8¬ßñ´ó1b da96c53f00f8b26f1cc29c20b05f4ee1h
+k
+java:S1128"0Remove this unused import 'java.io.IOException'.8ÏÂè…ý1b b4d0c6ab436c3bc3a3bfe8df6b26cb6eh
+‰
+java:S1128""NRemove this unused import 'com.tejait.batch10.repository.EmployeeRepository1'.8ÏÂè…ý1b 516982f13dec3c421647b2bd289ef67eh
+r
+java:S2629J"7Use the built-in formatting to construct this argument.8ïÁáãû1b f38c21c16819f0ecab5d348a2f616a4bh

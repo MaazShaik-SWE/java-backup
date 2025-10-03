@@ -1,0 +1,8 @@
+package com.tejait.batch10.serviceImpl;
+
+import com.tejait.batch10.service.StudentOneService;
+
+public class StudentOneImpl implements StudentOneService {
+	
+
+}

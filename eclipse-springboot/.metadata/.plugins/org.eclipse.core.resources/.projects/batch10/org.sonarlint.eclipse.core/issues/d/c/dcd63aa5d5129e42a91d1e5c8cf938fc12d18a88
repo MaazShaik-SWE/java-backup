@@ -1,0 +1,8 @@
+
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 3f57e21fa93ad5616438f0e84ed1da16h
+^
+java:S2093"*Change this "try" to a try-with-resources.b 080f651e3fcca17df3a47c2cecfcb880h
+u
+java:S1128":Remove this unused import 'java.io.FileNotFoundException'.8Èğ›äú1b b89887a624e18fec4911b47173e97534h
+p
+java:S1128"5Remove this unused import 'java.io.FileOutputStream'.8Èğ›äú1b 9a4be68a8620f037da31cf13e4df19f4h

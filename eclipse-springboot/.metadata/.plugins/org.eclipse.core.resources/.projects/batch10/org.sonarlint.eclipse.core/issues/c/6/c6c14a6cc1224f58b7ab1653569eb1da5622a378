@@ -1,0 +1,43 @@
+
+–
+java:S1488½"ZImmediately return this expression instead of assigning it to the temporary variable "ad".8ˆÅ”´ş1b 266a8643017831b67f1e6576fccc8499h
+k
+java:S1874½"/Remove this use of "getById"; it is deprecated.8ˆÅ”´ş1b cb0967062105f6e5f108a11bb956dcbdh
+	java:S112ú"FDefine and throw a dedicated exception instead of using a generic one.8óÓ™õş1b 15452a9b0f2356c3dabe720a67728b3dh
+e	java:S106g"+Replace this use of System.out by a logger.8¾Ç„íù1b bb1c3f2ea781263d3a2bb92b06a2061fh
+~
+java:S6813Ú"BRemove this field injection and use constructor injection instead.8¡ê€Šú1b 0132ec8cee01c5dd244e1a60fe6448a1h
+}
+java:S6813("BRemove this field injection and use constructor injection instead.8ˆÅ”´ş1b 0132ec8cee01c5dd244e1a60fe6448a1h
+}
+java:S6813v"BRemove this field injection and use constructor injection instead.8°»Ìù1b 0132ec8cee01c5dd244e1a60fe6448a1h
+‡
+java:S1192J"LDefine a constant instead of duplicating this literal "result is.." 3 times.8±€‘èú1b 4036e6fa3a7cbe63f5927dbb09a53a53h
+e	java:S106J"+Replace this use of System.out by a logger.8±€‘èú1b bb1c3f2ea781263d3a2bb92b06a2061fh
+~
+java:S6813¤"BRemove this field injection and use constructor injection instead.8óÓ™õş1b 0132ec8cee01c5dd244e1a60fe6448a1h
+k
+java:S1481â"/Remove this unused "dateFormat" local variable.8”ÛŠûş1b c5067a99b2b6fea28b3fc1ac28a1e40fh
+w	java:S125é"<This block of commented-out lines of code should be removed.8Û–ûş1b 083dd8cf3060191b7c5ba8fe19b42d80h
+l
+java:S1068µ"0Remove this unused "filterValues" private field.8ˆÅ”´ş1b 96284c4832a2269f2aa32650d6659562h
+~
+java:S6813³"BRemove this field injection and use constructor injection instead.8ÃÕ¦ùı1b 0132ec8cee01c5dd244e1a60fe6448a1h
+k
+java:S1128"0Remove this unused import 'java.time.LocalDate'.8”ÛŠûş1b ffa986c415054dd35650ac8c9c4c9ac7h
+}
+java:S6813]"BRemove this field injection and use constructor injection instead.8±€‘èú1b 0132ec8cee01c5dd244e1a60fe6448a1h
+h
+java:S1128	"-Remove this unused import 'java.time.ZoneId'.8Û–ûş1b 6093e5a0c3f3d95af6922a120710bb64h
+f	java:S106€"+Replace this use of System.out by a logger.8¡ê€Šú1b bb1c3f2ea781263d3a2bb92b06a2061fh
+z
+java:S1128"?Remove this unused import 'com.tejait.batch10.model.Employee1'.8Ìúõş1b 391012d4bc5bbc5a1fa8bcd606c93377h
+o
+java:S1128"4Remove this unused import 'java.time.LocalDateTime'.8”ÛŠûş1b 275b9778ea2ddb3b8c20ea1d3578f784h
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b e40b05574e279831da9758079c2db217h
+~
+java:S6813À"BRemove this field injection and use constructor injection instead.8¾Ç„íù1b 0132ec8cee01c5dd244e1a60fe6448a1h
+e
+java:S1128"*Remove this unused import 'java.sql.Date'.8Œãáõş1b 5e50a0e4c9a8efc6f5be819330003d4ch
+}
+java:S6813?"BRemove this field injection and use constructor injection instead.8ÚÔúÍş1b 0132ec8cee01c5dd244e1a60fe6448a1h

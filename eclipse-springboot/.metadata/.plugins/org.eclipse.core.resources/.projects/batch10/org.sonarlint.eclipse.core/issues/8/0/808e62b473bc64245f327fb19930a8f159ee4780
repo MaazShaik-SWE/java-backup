@@ -1,0 +1,64 @@
+
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b 647165940d2971f696436f6a7da1f89dh
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b abe65ebf00128eb35e0e67df8b49f2edh
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b aaaba253df39297822d324a05b763895h
+…
+java:S11283"JRemove this unused import 'org.springframework.core.io.ClassPathResource'.8…™„¨÷1b e994628b08c5f6f706a0f35f499f1fb4h
+|
+java:S11288"ARemove this unused import 'java.io.UnsupportedEncodingException'.8Û…Üð÷1b 2b9298eace5b733f22137f64303f212eh
+e	java:S106G"+Replace this use of System.out by a logger.8²´žö1b bb1c3f2ea781263d3a2bb92b06a2061fh
+u
+java:S1128":Remove this unused import 'java.io.FileNotFoundException'.8…™„¨÷1b b89887a624e18fec4911b47173e97534h
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b 57afcd6ec2cdb6e2fdfc774c111186a2h
+{
+java:S1128"@Remove this unused import 'org.springframework.http.HttpStatus'.8…™„¨÷1b 112fa9b8212b84b40482a74f5181f850h
+k
+java:S11289"0Remove this unused import 'java.io.InputStream'.8…™„¨÷1b cc0dbad5b0e60e18242d61f64dc8127ch
+h
+java:S1128"-Remove this unused import 'java.util.Arrays'.8…™„¨÷1b 54e9e610d6bdce198c93f75733e99130h
+Y
+java:S1128""Remove this duplicated import.8ö÷ü§÷1b fd209de4963ade899100123288589d80h
+o
+java:S1128"4Remove this unused import 'java.io.FileInputStream'.8…™„¨÷1b a0a6b17dde5e6926ca6ec6a6a0e655f3h
+d
+java:S1128")Remove this unused import 'java.io.File'.8…™„¨÷1b e8db65113c8c1ea42554352892db1143h
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b e67cc8822d52e6728cfa6f098ca962c3h
+n
+java:S11284"3Remove this unused import 'java.io.BufferedReader'.8…™„¨÷1b 0e794e4a956dc7a46732da2a38d615a0h
+e
+java:S2093J"*Change this "try" to a try-with-resources.8²´žö1b 080f651e3fcca17df3a47c2cecfcb880h
+
+java:S1128	"FRemove this unused import 'org.springframework.stereotype.Controller'.8…™„¨÷1b 1f7426544f804a9c7ef9ca65a1d1e411h
+e	java:S106["+Replace this use of System.out by a logger.8²´žö1b bb1c3f2ea781263d3a2bb92b06a2061fh
+q
+java:S11287"6Remove this unused import 'java.io.InputStreamReader'.8…™„¨÷1b 8aaf60f614be9ac5e8804829ea28ffa5h
+…
+java:S4488B"JReplace "@RequestMapping(method = RequestMethod.POST)" with "@PostMapping"8²´žö1b da96c53f00f8b26f1cc29c20b05f4ee1h
+Y
+java:S11285"Remove this duplicated import.8ö÷ü§÷1b 364bd9dcbbbdaa22e251f40366fe0ccch
+“	java:S116a"YRename this field "FILE_DIRECTORY" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.8õ­øžö1b e84ffcdd5acdb500fad98db110756420h
+Y
+java:S11286"Remove this duplicated import.8…™„¨÷1b e67cc8822d52e6728cfa6f098ca962c3h
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b 2d8bf506f6028897152539c38e1c947fh
+\
+java:S1170a"!Make this final field static too.8õ­øžö1b e84ffcdd5acdb500fad98db110756420h
+~
+java:S6813ƒ"BRemove this field injection and use constructor injection instead.8ò˜®§÷1b 0132ec8cee01c5dd244e1a60fe6448a1h
+Y
+java:S1128 "Remove this duplicated import.8ö÷ü§÷1b f7daf51c8d1fae012d7722cdfa37e0f6h
+Y
+java:S1128"Remove this duplicated import.8ö÷ü§÷1b cacaf6aad5cb6f0c3093d7c438b5eb62h
+v
+java:S1128.";Remove this unused import 'java.net.MalformedURLException'.8…™„¨÷1b 8d185d094d249d1ac97b2c17baef23e7h
+Y
+java:S11282"Remove this duplicated import.8ö÷ü§÷1b b4d0c6ab436c3bc3a3bfe8df6b26cb6eh
+Y
+java:S1128"Remove this duplicated import.8õ­øžö1b b4d0c6ab436c3bc3a3bfe8df6b26cb6eh
+y
+java:S1128(">Remove this unused import 'com.tejait.batch10.model.Employee'.8ªß¼¨÷1b a2f0734c76a76ded12410c3c712462b3h

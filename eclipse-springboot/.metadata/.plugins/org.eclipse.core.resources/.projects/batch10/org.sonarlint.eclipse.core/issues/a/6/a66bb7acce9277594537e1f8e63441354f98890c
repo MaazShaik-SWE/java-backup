@@ -1,0 +1,10 @@
+
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b 592ad127caaccbd76d88f5f67ca1c71dh
+œ
+java:S1488"aImmediately return this expression instead of assigning it to the temporary variable "resultDto".8ÍŒíŠü1b 7e575644a7737108016dd7bd21c704d8h
+}
+java:S6813"BRemove this field injection and use constructor injection instead.8¥¡Šü1b 0132ec8cee01c5dd244e1a60fe6448a1h
+s
+java:S1128	"8Remove this unused import 'jakarta.persistence.Convert'.8ÍŒíŠü1b 296c17f25f9644f772175bdd842cf309h
+µ
+java:S62048"zReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.8Ä¾ÅŒü1b f31c9542f92d797a57d6f9bafca179cdh

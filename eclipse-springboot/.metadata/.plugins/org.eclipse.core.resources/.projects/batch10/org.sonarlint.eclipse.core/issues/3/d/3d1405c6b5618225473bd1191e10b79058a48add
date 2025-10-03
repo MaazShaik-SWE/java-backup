@@ -1,0 +1,12 @@
+
+v
+java:S6813"BRemove this field injection and use constructor injection instead.b 0132ec8cee01c5dd244e1a60fe6448a1h
+ç	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b e40b05574e279831da9758079c2db217h
+î
+java:S1488"`Immediately return this expression instead of assigning it to the temporary variable "savedEmp".b 04311934cb38ccd4f6d9432f2de76b03h
+v	java:S125'"<This block of commented-out lines of code should be removed.8ˇöíÊ˙1b 990482f97b532bf6b58fb40be9660a83h
+z
+java:S1128
+"?Remove this unused import 'com.tejait.batch10.model.Employee1'.8úçíﬂ˚1b 391012d4bc5bbc5a1fa8bcd606c93377h
+ó
+java:S1488)"\Immediately return this expression instead of assigning it to the temporary variable "list".8ˇöíÊ˙1b 0834b7726607b862ff29f1ce0f2dffaeh

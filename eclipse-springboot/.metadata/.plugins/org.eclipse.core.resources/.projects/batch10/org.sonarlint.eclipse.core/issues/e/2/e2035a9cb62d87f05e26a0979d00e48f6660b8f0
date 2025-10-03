@@ -1,0 +1,6 @@
+
+‘
+java:S1488A"]Immediately return this expression instead of assigning it to the temporary variable "token".b 9e9d42386832e3b6c3baaa77ae7b6e13h
+ˆ	java:S116"URename this field "SECRET_KEY" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.b 5a8d2d734a1352f8d113d22eabf2d1cbh
+U
+java:S1170"!Make this final field static too.b 5a8d2d734a1352f8d113d22eabf2d1cbh

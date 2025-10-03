@@ -1,0 +1,13 @@
+package com.tejait.batch10.repository;
+
+
+import org.springframework.data.jpa.repository.config.JpaRepositoryConfigExtension;
+import org.springframework.stereotype.Repository;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+
+@Repository
+
+public interface StudentoneRepository<Studentone> extends JpaRepository<Studentone ,Integer>  {
+
+}

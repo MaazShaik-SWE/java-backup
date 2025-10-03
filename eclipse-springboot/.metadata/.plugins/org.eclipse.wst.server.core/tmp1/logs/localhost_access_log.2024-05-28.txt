@@ -1,0 +1,17 @@
+127.0.0.1 - - [28/May/2024:18:19:13 -0600] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:19:16 -0600] "GET /productcrudapp/ HTTP/1.1" 200 1067
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:24:59 -0600] "GET /productcrudapp/ HTTP/1.1" 200 1067
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:25:19 -0600] "GET /productcrudapp/ HTTP/1.1" 200 1067
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:25:25 -0600] "GET /productcrudapp/getAll HTTP/1.1" 200 248
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:31:36 -0600] "GET /productcrudapp/saveProduct?productId=1&productName=tv&desription=vu+45inch&price=23000 HTTP/1.1" 200 205
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:31:39 -0600] "GET /productcrudapp/index HTTP/1.1" 404 682
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:31:46 -0600] "GET /productcrudapp/index HTTP/1.1" 404 682
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:32:19 -0600] "GET /productcrudapp/ HTTP/1.1" 200 1067
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:33:17 -0600] "GET /productcrudapp/saveProduct?productId=2&productName=fridge&desription=lg+10inch&price=20000 HTTP/1.1" 200 205
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:33:22 -0600] "GET /productcrudapp/index HTTP/1.1" 404 682
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:33:57 -0600] "GET /productcrudapp/saveProduct?productId=3&productName=watch&desription=apple+smart+watch&price=100000 HTTP/1.1" 200 205
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:34:57 -0600] "GET /productcrudapp/updateProduct?productId=1&productName=tv&desription=vu+45inch&price=250000 HTTP/1.1" 200 210
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:35:31 -0600] "GET /productcrudapp/updateProduct?productId=3&productName=watch&desription=apple+smart+watch&price=50000 HTTP/1.1" 200 210
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:36:14 -0600] "GET /productcrudapp/deleteProduct?productId=2&productName=&desription=&price= HTTP/1.1" 200 209
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:37:09 -0600] "GET /productcrudapp/updateProduct?productId=1&productName=TV&desription=&price= HTTP/1.1" 400 762
+0:0:0:0:0:0:0:1 - - [28/May/2024:18:37:33 -0600] "GET /productcrudapp/updateProduct?productId=1&productName=TV&desription=vu+45inch&price=250000 HTTP/1.1" 200 210

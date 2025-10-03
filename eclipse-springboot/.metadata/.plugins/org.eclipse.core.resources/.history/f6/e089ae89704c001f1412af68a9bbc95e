@@ -1,0 +1,34 @@
+package com.tejait.batch10;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
+
+@SpringBootApplication     //equivalent to declaring @SpringBootConfiguration, @EnableAutoConfiguration and @ComponentScan.
+@EnableFeignClients     //to work and run with feign clients
+
+public class Batch10Application {
+
+	public static final Logger logger=LogManager.getLogger(Batch10Application.class);
+	public static void main(String[] args) {
+		SpringApplication.run(Batch10Application.class, args);
+		
+		logger.debug("debug logger");  //developer logs=purely for development environment purpose..
+		logger.info("info logger"); //production logs;;=for real time updates and failuers.
+		logger.warn("warn logger"); //warning logs;;eg..min time for transaction to be suceessfull etc..
+		logger.error("error logger"); //error logs eg;;transaction failed..
+		logger.fatal("fatal logger"); //to show server down..system down..etc....
+         
+		
+	}
+	 
+	//@Bean            to create a bean for other than component classes..
+	//public Resttemplate resttemplate() {
+		//return new resttemplate();
+//	}
+	
+
+}
+																					
