@@ -1,0 +1,8 @@
+
+e
+java:S1197	"*Move the array designators [] to the type.8»áïšø1b 3c707478538b71dc11c5a6e50dd2b5ach
+e	java:S106"+Replace this use of System.out by a logger.8»áïšø1b bb1c3f2ea781263d3a2bb92b06a2061fh
+‰
+java:S2095"NUse try-with-resources or close this "FileOutputStream" in a "finally" clause.8Ï©œø1b f23a6ff52e8512a7d5ee3d8e98569087h
+‹
+java:S2095"PUse try-with-resources or close this "ObjectOutputStream" in a "finally" clause.8Ï©œø1b 0387518b3ec499a7d136f993cbfda90bh

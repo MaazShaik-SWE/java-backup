@@ -1,0 +1,13 @@
+
+v	java:S125:"<This block of commented-out lines of code should be removed.8“–ÅÒ2b 623a6fbce6ab61013b30f15c829154dfh
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b ff43b8de4f41d5103405ddb62eb8d34eh
+e	java:S106"+Replace this use of System.out by a logger.8ıå­ØÒ2b bb1c3f2ea781263d3a2bb92b06a2061fh
+v	java:S125W"<This block of commented-out lines of code should be removed.8åşÖØÒ2b 0e83b4cb8a2e62ac9459a6952911951ch
+h
+java:S1128"-Remove this unused import 'java.util.Arrays'.8åşÖØÒ2b 54e9e610d6bdce198c93f75733e99130h
+i
+java:S1128".Remove this unused import 'java.util.Scanner'.8åşÖØÒ2b b7980e5a855076962d24cb5e2e5c6601h
+Z
+java:S1659
+"Declare "j" on a separate line.8É·ˆÙÒ2b 363b122c528f54df4a0446b6bab05515h
+v	java:S125"<This block of commented-out lines of code should be removed.8É·ˆÙÒ2b b8d336f621508f9d93ed0b5c345a61e0h

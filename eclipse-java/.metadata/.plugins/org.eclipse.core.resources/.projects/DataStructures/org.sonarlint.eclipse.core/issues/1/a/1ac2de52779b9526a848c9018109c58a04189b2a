@@ -1,0 +1,4 @@
+
+ç	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b ff43b8de4f41d5103405ddb62eb8d34eh
+v
+java:S2094"BRemove this empty class, write its code or make it an "interface".b fbe7673def74cd93e30a0151912c5b57h

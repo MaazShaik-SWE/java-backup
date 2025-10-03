@@ -1,0 +1,11 @@
+
+ç	java:S115"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b 787c74a2e618a696e34e025adda33ad3h
+ç	java:S115"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b 944ba223a5c1b5f4b495708e7cd5ee37h
+ç	java:S115"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b 1a31a6f65cc993ff6bd9a5b85f0520b0h
+ç	java:S115"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b aae446086f8e81194ed115b566bf2e3dh
+ç	java:S115"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b c395246f710b0e2c86b7ed82f7f56ce3h
+ç	java:S115	"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b f6f7fec07f372b7bd5eb196bbca0f3f4h
+ç	java:S115
+"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.b 6036c3d913f49f28f35d734589840310h
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh

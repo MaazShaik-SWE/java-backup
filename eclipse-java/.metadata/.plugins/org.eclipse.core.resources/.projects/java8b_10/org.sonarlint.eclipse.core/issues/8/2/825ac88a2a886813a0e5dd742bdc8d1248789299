@@ -1,0 +1,28 @@
+
+q
+java:S1854"=Remove this useless assignment to local variable "findFirst".b 46ac578920f2f084a707a6d5d5a1edf8h
+p
+java:S1854"<Remove this useless assignment to local variable "anyMatch".b 74feef8563c9501cd4081818835d4a8dh
+a
+java:S1481"-Remove this unused "allmatch" local variable.b 79a783d419d82a268ac360d52007b2e1h
+p
+java:S1854"<Remove this useless assignment to local variable "nonmatch".b 97d5a5f87b00d21510b349c6b8524313h
+®
+java:S6204"zReplace this usage of 'Stream.collect(Collectors.toList())' with 'Stream.toList()' and ensure that the list is unmodified.b f31c9542f92d797a57d6f9bafca179cdh
+`
+java:S1481",Remove this unused "findany" local variable.b b7943899cd3f2b8d91aa618ba56340b0h
+„
+java:S3655"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.b 968fa82ea1a313d8653fbd3c83600160h
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+a
+java:S1481"-Remove this unused "anyMatch" local variable.b 396d4d357f36b11852a3aecb6135decbh
+a
+java:S1481"-Remove this unused "nonmatch" local variable.b d921cd1b67121ea9e1dfbdf77de535d3h
+o
+java:S1854";Remove this useless assignment to local variable "findany".b ebe72bdc1384aa64c9c0f579c54030dbh
+b
+java:S1481".Remove this unused "findFirst" local variable.b a76ca0213550343df9795b4d36c120fch
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+p
+java:S1854"<Remove this useless assignment to local variable "allmatch".b d206474a1590c793dd0da4a964f9d7d3h
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh

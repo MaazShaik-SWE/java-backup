@@ -1,0 +1,4 @@
+
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+o	java:S125"<This block of commented-out lines of code should be removed.b 87ac9f18610c4a8a14e37f175244ca68h
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh

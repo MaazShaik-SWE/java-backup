@@ -1,0 +1,33 @@
+package practice;
+
+import java.util.Scanner;
+
+public class PrimeorNot {
+public static void main(String[] args) {
+	
+	
+	Scanner sc =new Scanner(System.in);
+	//System.out.println("please enter number");
+	 int n =sc.nextInt();
+	  
+	 
+	 
+	 /* if(n%i==0) {
+		  System.out.println("prime no");
+	  }else {
+		  System.out.println("not prime");
+	  } */
+	 
+	 
+	 
+	
+	 if (n%1==0 && n%n==0) {
+		 System.out.println( n +"is a prime number");
+		 
+	 }else {
+		 System.out.println(n +"is not a prime number");
+	 } 
+	
+}
+
+}

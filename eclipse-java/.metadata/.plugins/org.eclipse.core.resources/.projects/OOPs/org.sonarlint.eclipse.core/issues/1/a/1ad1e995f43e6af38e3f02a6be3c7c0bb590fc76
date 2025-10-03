@@ -1,0 +1,9 @@
+
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+n
+java:S1161":Add the "@Override" annotation above this method signatureb 52b61eeedcfe3f4011f96c83a90e9d73h
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+n
+java:S1161	":Add the "@Override" annotation above this method signatureb b5237b6a7892a42a4a7a60fdfbe828b9h
+^	java:S106
+"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh

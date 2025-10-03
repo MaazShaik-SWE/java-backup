@@ -1,0 +1,7 @@
+
+e	java:S106"+Replace this use of System.err by a logger.8м’№ью1b af259b5629da223c99d853ddc8045589h
+И
+java:S2095
+"MUse try-with-resources or close this "FileInputStream" in a "finally" clause.8м’№ью1b de8397008db8991b7ea64d1f19e97131h
+К
+java:S2095"OUse try-with-resources or close this "ObjectInputStream" in a "finally" clause.8м’№ью1b e0c7c12b8880ba4d79a668c8d6b87b6ch

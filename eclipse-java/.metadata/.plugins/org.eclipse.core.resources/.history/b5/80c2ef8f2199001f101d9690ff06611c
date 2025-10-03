@@ -1,0 +1,24 @@
+package practice;
+
+public class ReverseString1 {
+	public static void main(String[] args) {
+		String rev="";
+		
+		
+		String s="ABCDEF";
+		
+		for(int i=s.length()-1;i>=0;i--) {
+			 //6-1;
+			rev =rev+s.charAt(i);
+			//space+F=F
+			//F+E
+			
+			
+			
+			
+			
+		}
+		System.out.println(rev);
+	}
+
+}

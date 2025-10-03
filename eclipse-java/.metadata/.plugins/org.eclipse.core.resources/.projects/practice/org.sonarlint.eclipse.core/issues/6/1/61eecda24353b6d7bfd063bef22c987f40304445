@@ -1,0 +1,9 @@
+
+k
+java:S1128"7Remove this unused import 'java.util.stream.IntStream'.b 9109a848a9a5e87b6249744cc6454f69h
+v	java:S125)"<This block of commented-out lines of code should be removed.8‹À×ˆÒ2b 1ae1c37bf0e338530feffc0bfcc613c4h
+v	java:S125"<This block of commented-out lines of code should be removed.8ÖæÚž¶2b 4f3916a3cd780e238a9015a921d8d18bh
+h
+java:S1128"-Remove this unused import 'java.util.Arrays'.8ÖæÚž¶2b 54e9e610d6bdce198c93f75733e99130h
+e	java:S106."+Replace this use of System.out by a logger.8Þ§ËˆÒ2b bb1c3f2ea781263d3a2bb92b06a2061fh
+e	java:S106/"+Replace this use of System.out by a logger.8·¤ØÒ2b bb1c3f2ea781263d3a2bb92b06a2061fh

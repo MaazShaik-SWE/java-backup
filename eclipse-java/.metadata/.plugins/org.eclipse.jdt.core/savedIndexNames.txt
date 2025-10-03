@@ -1,0 +1,12 @@
+INDEX VERSION 1.134+C:\Users\rakesh\eclipse-java\.metadata\.plugins\org.eclipse.jdt.core
+435235031.index
+1059529389.index
+2651742271.index
+3413270776.index
+4194743264.index
+2126834807.index
+3601885327.index
+1755401707.index
+4039584403.index
+1865797976.index
+1587809821.index

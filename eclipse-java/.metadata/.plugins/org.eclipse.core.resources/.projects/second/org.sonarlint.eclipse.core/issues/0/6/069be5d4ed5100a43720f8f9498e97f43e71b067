@@ -1,0 +1,9 @@
+
+l
+java:S1854"8Remove this useless assignment to local variable "name".b 0e00183483e069fd2f055093695bbf41h
+^
+java:S1197"*Move the array designators [] to the type.b 057761dbe0d292550f3669c3f84a7a07h
+^	java:S106
+"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+]
+java:S1481")Remove this unused "name" local variable.b b068931cc450442b63f5b3d276ea4297h

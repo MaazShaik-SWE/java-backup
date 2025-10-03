@@ -1,0 +1,10 @@
+
+^	java:S106W"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+^	java:S106N"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+^	java:S106Q"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+R
+java:S11281"Remove this duplicated import.b 54e9e610d6bdce198c93f75733e99130h
+o	java:S125"<This block of commented-out lines of code should be removed.b ab3b64c0d5a4ef1ca17399fb9c51d97fh
+^	java:S106U"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh
+R
+java:S11282"Remove this duplicated import.b b7980e5a855076962d24cb5e2e5c6601h

@@ -1,0 +1,13 @@
+
+e	java:S106"+Replace this use of System.out by a logger.8ó©‹ê®2b bb1c3f2ea781263d3a2bb92b06a2061fh
+p
+java:S1854"5Remove this useless assignment to local variable "r".8³’”ê®2b 950db5675a38461b61972754e3522fc5h
+r
+java:S2589"7Remove this expression which always evaluates to "true"8³’”ê®2b b50d1f16053b0887295c4ecddc4db54ch
+a
+java:S1481"&Remove this unused "r" local variable.8³’”ê®2b 4b43b0aee35624cd95b910189b3dc231h
+i
+java:S1121".Extract the assignment out of this expression.8³’”ê®2b 43ec3e5dee6e706af7766fffea512721h
+p
+java:S1854"5Remove this useless assignment to local variable "r".8³’”ê®2b 2bd418bf7ea68c40b4cc9bd816218308h
+e	java:S106 "+Replace this use of System.out by a logger.8ó©‹ê®2b bb1c3f2ea781263d3a2bb92b06a2061fh

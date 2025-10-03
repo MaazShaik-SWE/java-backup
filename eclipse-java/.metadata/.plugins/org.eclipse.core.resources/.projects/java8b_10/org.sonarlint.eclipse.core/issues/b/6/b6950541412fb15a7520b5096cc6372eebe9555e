@@ -1,0 +1,5 @@
+
+„	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.b cda522d4353b166cc2dee84673307b4eh
+o	java:S125"<This block of commented-out lines of code should be removed.b bcae85d79d1f6b2b4a4170fcc370d7dbh
+o	java:S125	"<This block of commented-out lines of code should be removed.b c0a4636e14eb4f6b03cb2dde77b07d70h
+^	java:S106"+Replace this use of System.out by a logger.b bb1c3f2ea781263d3a2bb92b06a2061fh

@@ -1,0 +1,10 @@
+
+e
+java:S1197"*Move the array designators [] to the type.8‡’øÏ½2b f0ff4deb6b15e321119745ccfd082053h
+e
+java:S1197"*Move the array designators [] to the type.8‡’øÏ½2b 3c707478538b71dc11c5a6e50dd2b5ach
+	java:S120"ZRename this package name to match the regular expression '^[a-z_]+(\.[a-z_][a-z0-9_]*)*$'.b ff43b8de4f41d5103405ddb62eb8d34eh
+d
+java:S1481")Remove this unused "temp" local variable.8‡’øÏ½2b 3d801aa532c1cec3ee82d87a99fdf63fh
+s
+java:S1854"8Remove this useless assignment to local variable "temp".8‡’øÏ½2b 7d20e1e7d03a0e3831dac913274fa508h
